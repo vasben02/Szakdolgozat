@@ -8,3 +8,4 @@ Szintetikus adathalmaz-előállító pipeline SQLite adatbázison (`property_dat
 - `property_database.db` – Ingatlanhirdetési SQLite adatbázis.
 - `querys.txt` – A generált 5000 SQL lekérdezés.
 - `dataset.csv` – A tanításhoz használt adathalmaz a vektorokkal és a valós darabszámokkal (`real_count`).
+- `dt_model.py` - Döntési fa alapmodell szkript ami a dataset.csv-t használja.
