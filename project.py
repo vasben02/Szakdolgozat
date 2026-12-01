@@ -110,10 +110,10 @@ def join():
     return join_bits
 
 
-conn = sqlite3.connect("property_database.db")
+conn = sqlite3.connect("data/property_database.db")
 db_cursor = conn.cursor()
 
-with open("querys.txt", "r", encoding="utf-8") as input_file, open("dataset.csv", "w", encoding="utf-8") as output_file:
+with open("querys.txt", "r", encoding="utf-8") as input_file, open("data/dataset.csv", "w", encoding="utf-8") as output_file:
     output_file.write("vector,real_count\n")
 
     for line in input_file:

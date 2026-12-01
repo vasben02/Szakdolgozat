@@ -1,7 +1,7 @@
 import sqlite3
 import random
 
-conn = sqlite3.connect('property_database.db')
+conn = sqlite3.connect('data/property_database.db')
 db_cursor = conn.cursor()
 
 db_cursor.execute("SELECT MIN(price), MAX(price) FROM A")
